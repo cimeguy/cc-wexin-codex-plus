@@ -2,6 +2,10 @@
 
 WeChat bridge for Claude Code and Codex via the official iLink Bot API.
 
+  - 上游仓库根目录：https://github.com/qufei1993/cc-weixin/tree/main
+  - 上游插件包定义：https://github.com/qufei1993/cc-weixin/blob/main/plugins/weixin/package.json
+  - 上游 Codex 安装文档：https://github.com/qufei1993/cc-weixin/blob/main/docs/INSTALL-CODEX.md
+
 ## What It Does
 
 - Runs as a long-lived WeChat bridge.
