@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+*.log
+.DS_Store
+coverage/
+dist/
+*.tmp
+*.swp
+.env
+.env.*
